@@ -1,0 +1,26 @@
+[
+  {
+    "content": "更新 videos/README.md：说明视频/GIF 文件上传方法与 img src 引用方式",
+    "id": "1",
+    "priority": "high",
+    "status": "completed"
+  },
+  {
+    "content": "修改 PLC 案例（Case 4）从 video 改为 GIF + 新增 Case 5（点云树模型）+ 重新编号",
+    "id": "2",
+    "priority": "high",
+    "status": "completed"
+  },
+  {
+    "content": "在 script.js 中扩展模态逻辑支持 GIF（img 标签）与 MP4（video 标签）双模式",
+    "id": "3",
+    "priority": "high",
+    "status": "completed"
+  },
+  {
+    "content": "运行 build + dev 验证",
+    "id": "4",
+    "priority": "high",
+    "status": "completed"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "content": "删除学习笔记板块及相关导航链接",
+    "id": "1",
+    "status": "completed",
+    "priority": "high"
+  },
+  {
+    "content": "为5个项目卡片配置封面图片（使用用户上传的URL）",
+    "id": "2",
+    "status": "completed",
+    "priority": "high"
+  },
+  {
+    "content": "在联系我区域添加简历PDF下载按钮",
+    "id": "3",
+    "status": "completed",
+    "priority": "high"
+  },
+  {
+    "content": "补全时间线缺失信息（大陆投资实习、本科经历等）",
+    "id": "4",
+    "status": "completed",
+    "priority": "medium"
+  },
+  {
+    "content": "修复项目经历锚点跳转逻辑",
+    "id": "5",
+    "status": "completed",
+    "priority": "high"
+  }
+]

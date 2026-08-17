@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "source": "meoo-template",
+  "templateTitle": "技术作品集官网",
+  "templateVersionNo": "2",
+  "licenseType": "meoo-non-commercial-remix",
+  "licenseVersion": "1.0",
+  "licenseDocUrl": "https://docs.meoo.com/license",
+  "licenseDisplayName": "非商用授权 1.0",
+  "licenseSummary": {
+    "can": [
+      "Remix 二创",
+      "个人学习",
+      "作品展示",
+      "非营利项目"
+    ],
+    "cannot": [
+      "商业用途",
+      "删除原作者署名"
+    ]
+  },
+  "originalAuthor": {
+    "displayName": "ternence_92"
+  },
+  "protectedFiles": [
+    "LICENSE",
+    "README.md",
+    "meoo-template-origin.json"
+  ],
+  "generatedAt": "2026-08-12T10:10:26.609Z"
+}
