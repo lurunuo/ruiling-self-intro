@@ -13,8 +13,14 @@
 - `index.html`：页面结构，含 Hero / 关于我 / 技术栈 / 项目经历(Case Studies) / 联系我 / 页脚 / 视频模态弹窗
 - `styles.css`：全部样式，设计令牌在 `:root`，Case Study 卡片样式在文件后半部，视频模态样式在动画段之前
 - `script.js`：IIFE 封装，含导航/表单/滚动动画/导航高亮/视频模态弹窗逻辑
-- `videos/`：本地 MP4/GIF 媒体存放目录，通过 `data-video` 或 `data-gif` 属性引用，文件名与案例编号对应
+- `videos/`：本地 MP4/GIF 媒体存放目录（已迁移至云存储），通过 `data-video` 或 `data-gif` 属性引用 CDN URL，文件名与案例编号对应
 <!-- - `functions/send-contact-email/index.ts`：Meoo Cloud Edge Function，服务端邮件发送逻辑 -->
+
+### 媒体资源引用规范
+- **所有视频和图片必须使用 Meoo Cloud CDN URL**，格式为 `https://conversation.cdn.meoo.host/conversations/{conversationId}/video|image/{date}/{filename}?auth_key={key}`
+- **禁止在代码中使用本地相对路径**（如 `./videos/case1.mp4`），必须从 `.assets_mapping` 第 3 列获取 CDN URL
+- **Ruiling_Portfolio 存储桶**：已创建公开访问存储桶（id: `ruiling_portfolio`），用于存放项目媒体资源；当前媒体文件通过平台对话上传自动获得永久 CDN 链接
+- **大文件处理**：超过 50MB 的文件不会下载到沙箱本地，`.assets_mapping` 中 local_path 标记为 `⚠️`，但 CDN URL 仍可正常使用
 
 ### 视频/GIF 模态弹窗数据流
 1. `.video-trigger` 元素携带 `data-video`（MP4 路径）或 `data-gif`（GIF 路径）和 `data-title`（弹窗标题）
@@ -28,7 +34,7 @@
 - 按时间由近到远排列（降序），编号 01→05 对应从最新到最早的项目
 - 当前顺序：01(2025.10–2026.03) → 02(2025.04–2025.10) → 03(2024.11–2025.03) → 04(2023.10–2024.02) → 05(2022.02–2022.08)
 - 媒体文件命名与编号对应：`case{N}-{项目名}.mp4`（全部统一为 MP4 格式）
-- Case 4 (material-flow.mp4) 因文件过大（>50MB）通过 CDN URL 引用，其他视频存放在 `videos/` 目录
+- **所有视频均通过 Meoo Cloud CDN URL 引用**，不再使用本地相对路径
 
 ## What Didn't Work
 - ❌ 视频播放按钮初始 `opacity: 0`（仅 hover 显示）→ 截图静态验证时不可见，误判为功能缺失 → 改为默认 `opacity: 0.7`，hover 时 `opacity: 1` + `scale(1)`
